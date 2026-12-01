@@ -52,7 +52,7 @@ def verify():
         r_tilde_Y_t_plus_1, y_t = update(r_tilde_Y_t, y_t_minus_1, u_Y_t)
         u_X_t = matvec(A, y_t)
         r_tilde_X_t_plus_1, x_t_plus_1 = update(r_tilde_X_t, x_t, u_X_t)
-        profiles.append((x_t, y_t))  # Output of Algorithm 2 at iterate t.
+        profiles.append((x_t, y_t))
         if max(u_X_t) + max(u_Y_t) <= Fraction("1.56e-6"):
             raise ValueError(f"The gap bound fails at iterate {t}.")
         state = r_tilde_X_t_plus_1, r_tilde_Y_t_plus_1, x_t_plus_1, y_t
