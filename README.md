@@ -6,8 +6,7 @@ $$
 \lim_{T\to\infty} Gap \left(\bar{\mathbf{x}}^{(T)},\bar{\mathbf{y}}^{(T)}\right) \approx 6.991807814 \times10^{-20} > 0, \quad \inf_{t\ge1} Gap\left(\mathbf{x}^{(t)},\mathbf{y}^{(t)}\right) \approx 1.563610726 \times10^{-6} > 0.
 $$
 
-
-This counterexample answers in the negative the open questions raised by [*Last-Iterate Convergence Properties of Regret-Matching Algorithms in Games*](https://arxiv.org/abs/2311.00676) about average-, best-, and last-iterate convergence of Alt-PRM+. 
+This counterexample resolves the average- and last-iterate convergence questions for Alt-PRM+ raised by [*Last-Iterate Convergence Properties of Regret-Matching Algorithms in Games*](https://arxiv.org/abs/2311.00676). It also rules out best-iterate convergence.
 
 ### References
 
