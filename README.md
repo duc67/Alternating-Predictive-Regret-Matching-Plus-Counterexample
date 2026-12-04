@@ -1,9 +1,9 @@
 This repository gives a finite two-player zero-sum game in which the average, best, and last iterates of alternating predictive regret matching+ (Alt-PRM+) all fail to approach Nash equilibrium. This counterexample accompanies our work [*On the Convergence of Alternating Regret Matching Algorithms*](https://arxiv.org/abs/2611.02521) (further discussion about this will be included in a future manuscript). 
 
-To construct the full payoff matrix from the $200 \times 200$ core matrix with rational entries in `core200.csv`, keep each of the first 45 rows once, take $2^{147}$ copies of each remaining row, and apply the same rule to the columns. When both players initialize with zero regrets and uniform strategies, the block of iterates from 4 through 28 repeats indefinitely. The script `verify.py` certifies the following gap bounds using exact rational arithmetic.
+To construct the full payoff matrix from the $40 \times 40$ core matrix with rational entries in `core40.csv`, keep each of the first 9 rows once, take $2^{147}$ copies of each remaining row, and apply the same rule to the columns. When both players initialize with zero regrets and uniform strategies, the block of iterates from 4 through 28 repeats indefinitely. The script `verify.py` computes both gaps as exact rational numbers and certifies that they are strictly positive. For readability, we report their values rounded to ten significant figures.
 
 $$
-\lim_{T\to\infty} Gap \left(\bar{\mathbf{x}}^{(T)},\bar{\mathbf{y}}^{(T)}\right)>6.99\times10^{-20}, \quad \inf_{t\ge1} Gap\left(\mathbf{x}^{(t)},\mathbf{y}^{(t)}\right)>1.56\times10^{-6}.
+\lim_{T\to\infty} Gap \left(\bar{\mathbf{x}}^{(T)},\bar{\mathbf{y}}^{(T)}\right) \approx 6.991807814 \times10^{-20} > 0, \quad \inf_{t\ge1} Gap\left(\mathbf{x}^{(t)},\mathbf{y}^{(t)}\right) \approx 1.563610726 \times10^{-6} > 0.
 $$
 
 
