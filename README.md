@@ -6,9 +6,10 @@ $$
 \lim_{T\to\infty} Gap \left(\bar{\mathbf{x}}^{(T)},\bar{\mathbf{y}}^{(T)}\right) \approx 6.991807814 \times10^{-20} > 0, \quad \inf_{t\ge1} Gap\left(\mathbf{x}^{(t)},\mathbf{y}^{(t)}\right) \approx 1.563610726 \times10^{-6} > 0.
 $$
 
-This counterexample resolves the average- and last-iterate convergence questions for Alt-PRM+ raised by [*Last-Iterate Convergence Properties of Regret-Matching Algorithms in Games*](https://arxiv.org/abs/2311.00676). It also rules out best-iterate convergence.
+This counterexample resolves the average- and last-iterate convergence questions for Alt-PRM+ raised by [*Last-iterate Convergence in Extensive-Form Games*](https://arxiv.org/abs/2106.14326) (Lee et al., 2021) and [*Last-Iterate Convergence Properties of Regret-Matching Algorithms in Games*](https://arxiv.org/abs/2311.00676) (Cai et al., 2025). It also rules out best-iterate convergence.
 
 ### References
 
 1. Anh Duc Nguyen, Ioannis Anagnostides, Brian Hu Zhang, and Tuomas Sandholm (2026). [*On the Convergence of Alternating Regret Matching Algorithms*](https://arxiv.org/abs/2611.02521). arXiv:2611.02521.
-2. Yang Cai, Gabriele Farina, Julien Grand-Clément, Christian Kroer, Chung-Wei Lee, Haipeng Luo, and Weiqiang Zheng (2025). [*Last-Iterate Convergence Properties of Regret-Matching Algorithms in Games*](https://arxiv.org/abs/2311.00676). International Conference on Learning Representations (ICLR).
+2. Chung-Wei Lee, Christian Kroer, and Haipeng Luo (2021). [*Last-iterate Convergence in Extensive-Form Games*](https://arxiv.org/abs/2106.14326). Conference on Neural Information Processing Systems (NeurIPS). 
+3. Yang Cai, Gabriele Farina, Julien Grand-Clément, Christian Kroer, Chung-Wei Lee, Haipeng Luo, and Weiqiang Zheng (2025). [*Last-Iterate Convergence Properties of Regret-Matching Algorithms in Games*](https://arxiv.org/abs/2311.00676). International Conference on Learning Representations (ICLR).
