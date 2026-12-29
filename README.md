@@ -5,11 +5,11 @@ To construct the full payoff matrix from the $36 \times 36$ rational matrix in [
 When both players start with zero regrets and uniform strategies, the full state at the end of iteration 31 coincides with that at the end of iteration 4. Thus, the 27 strategy profiles from iterations 4 through 30 repeat indefinitely. The uniform averages converge to the mean of these 27 profiles, which is not a Nash equilibrium. The smallest duality gap over all played profiles occurs at iteration 27. We compute both gaps in exact rational arithmetic and report their values rounded to ten significant figures.
 
 $$
-\lim_{T \to \infty} \operatorname{Gap}\left(\bar{\mathbf{x}}^{(T)}, \bar{\mathbf{y}}^{(T)}\right) \approx 1.831472972 \times 10^{-42} > 0,
+\lim_{T \to \infty} \mathrm{Gap}\left(\bar{\mathbf{x}}^{(T)}, \bar{\mathbf{y}}^{(T)}\right) \approx 1.831472972 \times 10^{-42} > 0,
 $$
 
 $$
-\inf_{t \ge 1} \operatorname{Gap}\left(\mathbf{x}^{(t)}, \mathbf{y}^{(t)}\right) \approx 1.500551444 \times 10^{-19} > 0.
+\inf_{t \ge 1} \mathrm{Gap}\left(\mathbf{x}^{(t)}, \mathbf{y}^{(t)}\right) \approx 1.500551444 \times 10^{-19} > 0.
 $$
 
 This counterexample resolves the open question of average-iterate convergence for Alt-PRM+ raised by [Cai et al. (2025)](https://arxiv.org/abs/2311.00676). It also shows that the last-iterate convergence observed in experiments by [Lee et al. (2021)](https://arxiv.org/abs/2106.14326) and [Cai et al. (2025)](https://arxiv.org/abs/2311.00676) can fail in general.
